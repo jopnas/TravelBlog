@@ -46,10 +46,25 @@ h3 {
 }
 
 #hero {
+  .content {
+    background: transparent url("../img/hero_photo.png") no-repeat 0 0 scroll;
+    background-size: contain;
+  }
+
   .hero-text {
+    padding: 143px 198px 0 104px;
+    width: calc(100% - 541px);
+    height: 547px;
+    background: transparent url("../img/hero_shape.svg") no-repeat 0 0 scroll;
+    background-size: contain;
+
     h1 {
       font-size: 60px;
-      color: #54370D;
-    }    
+      color: #54370d;
+    }
+
+    p {
+
+    }
   }
 }

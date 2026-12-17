@@ -8,6 +8,11 @@
   scroll-behavior: smooth;
 }
 
+body {
+  font-family: 'Palanquin', Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 24px;
+}
+
 header,
 section,
 footer {
@@ -52,19 +57,23 @@ h3 {
   }
 
   .hero-text {
-    padding: 143px 198px 0 104px;
+    padding: 143px 450px 0 104px;
     width: calc(100% - 541px);
     height: 547px;
     background: transparent url("../img/hero_shape.svg") no-repeat 0 0 scroll;
     background-size: contain;
-
+  
     h1 {
+      padding-bottom: 10px;
       font-size: 60px;
       color: #54370d;
     }
 
     p {
-
+      font-size: 28px;
+      font-weight: 500;
+      line-height: 110%;
+      color: #54370d;
     }
   }
 }

@@ -1,12 +1,5 @@
-@media screen and (max-width: 800px) {
-  body {
-    background-color: aqua;
-  }
-
-  h2 {
-    font-family: "Arima";
-    font-weight: 700;
-    font-size: 52px;
-    color: #4ea487;
+@media screen and (max-width: 400px) {
+  .mobile-nav {
+    display: flex;
   }
 }

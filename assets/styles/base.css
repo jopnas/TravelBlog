@@ -13,6 +13,7 @@ body {
   font-size: 24px;
 }
 
+
 header,
 section,
 footer {
@@ -20,9 +21,17 @@ footer {
   width: 100%;
 }
 
+header {
+
+}
+
 section {
   flex-direction: column;
   align-items: center;
+}
+
+.mobile-nav {
+  display: none;
 }
 
 .content {
@@ -59,7 +68,7 @@ h3 {
     padding: 143px 450px 0 104px;
     width: 647px;
     height: 541px;
-    background: transparent url("../img/hero_shape.svg") no-repeat 0 0 scroll;
+    background: transparent url("../img/hero_shape.png") no-repeat 0 0 scroll;
 
     h1,
     p {
@@ -89,8 +98,7 @@ h3 {
 
       .circle-text {
         display: block;
-        transform: rotate(0deg);
-        animation: fullRotation 10s linear infinite;
+        animation: fullRotation 20s linear infinite;
       }
 
       .turkey-flag {

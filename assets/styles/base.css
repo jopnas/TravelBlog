@@ -46,7 +46,10 @@ h3 {
 }
 
 #hero {
-  h1 {
-      
+  .hero-text {
+    h1 {
+      font-size: 60px;
+      color: #54370D;
+    }    
   }
 }

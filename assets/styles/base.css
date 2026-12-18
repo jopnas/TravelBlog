@@ -109,6 +109,90 @@ h3 {
     }
   }
 }
+.slider-a{
+    width: 1200px;
+    height: 533px;
+    
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+
+    position: relative;
+    overflow: hidden;
+
+    border-top-right-radius: 100px;
+}
+
+.slider-a input{
+    z-index: 2;
+    margin:0 6px 20px 6px;
+
+}
+
+.slider-a-wrapper{
+    width: 400%;
+    height: 100%;
+
+    position: absolute;
+   
+    display: flex;
+
+transition: all 1s ease-in-out;
+
+
+    img{width: 100%;
+    height: 100%;
+object-fit: cover;
+z-index: 0;
+
+position: absolute;
+top: 0;
+left: 0;}
+
+    h2{
+font-size: 48px;
+position: relative;
+z-index: 1;
+color: white;
+padding-top: 40px;
+padding-left: 40px;
+    }
+
+    p{
+font-size: 28px;
+position: relative;
+z-index: 1;
+color: white;
+padding-top: 30px;
+padding-left: 40px;
+    
+}
+}
+
+.slider-a-element{
+    height: 100%;
+    width: calc(100% / 4) ;
+    position: relative;
+}
+
+
+
+.slider-a input[value="one"]:checked~.slider-a-wrapper{
+    transform: translateX(calc(150%/4));
+}
+
+.slider-a input[value="two"]:checked~.slider-a-wrapper{
+    transform: translateX(calc(50%/4));
+}
+
+.slider-a input[value="three"]:checked~.slider-a-wrapper{
+    transform: translateX(calc(-50%/4));
+}
+
+.slider-a input[value="four"]:checked~.slider-a-wrapper{
+    transform: translateX(calc(-150%/4));
+}
 
 @keyframes fullRotation {
   from {

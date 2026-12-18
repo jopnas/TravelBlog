@@ -8,6 +8,12 @@
   scroll-behavior: smooth;
 }
 
+body {
+  font-family: "Palanquin", Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 24px;
+}
+
+
 header,
 section,
 footer {
@@ -18,6 +24,10 @@ footer {
 section {
   flex-direction: column;
   align-items: center;
+}
+
+.mobile-nav {
+  display: none;
 }
 
 .content {
@@ -47,24 +57,64 @@ h3 {
 
 #hero {
   .content {
-    background: transparent url("../img/hero_photo.png") no-repeat 0 0 scroll;
-    background-size: contain;
+    background: transparent url("../img/hero_photo.png") no-repeat center 0 scroll;
   }
 
   .hero-text {
-    padding: 143px 198px 0 104px;
-    width: calc(100% - 541px);
-    height: 547px;
+    padding: 143px 450px 0 104px;
+    width: 647px;
+    height: 541px;
     background: transparent url("../img/hero_shape.svg") no-repeat 0 0 scroll;
-    background-size: contain;
+
+    h1,
+    p {
+      width: 345px;
+    }
 
     h1 {
+      padding-bottom: 10px;
       font-size: 60px;
       color: #54370d;
     }
 
     p {
-
+      font-size: 28px;
+      font-weight: 500;
+      line-height: 110%;
+      color: #54370d;
     }
+
+    .circle-animation {
+      position: absolute;
+      bottom: 80px;
+      right: 50px;
+      width: 160px;
+      height: 160px;
+      filter: drop-shadow(-2px 4px 10px rgba(0,0,0,0.25));
+
+      .circle-text {
+        display: block;
+        animation: fullRotation 20s linear infinite;
+      }
+
+      .turkey-flag {
+        position: absolute;
+        display: block;
+        width: 50px;
+        height: 50px;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+      }
+    }
+  }
+}
+
+@keyframes fullRotation {
+  from {
+    transform: rotate(0deg); 
+  }
+  to {
+    transform: rotate(359deg);
   }
 }

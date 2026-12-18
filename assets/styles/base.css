@@ -13,7 +13,6 @@ body {
   font-size: 24px;
 }
 
-
 header,
 section,
 footer {
@@ -57,7 +56,8 @@ h3 {
 
 #hero {
   .content {
-    background: transparent url("../img/hero_photo.png") no-repeat center 0 scroll;
+    background: transparent url("../img/hero_photo.png") no-repeat center 0
+      scroll;
   }
 
   .hero-text {
@@ -90,7 +90,7 @@ h3 {
       right: 50px;
       width: 160px;
       height: 160px;
-      filter: drop-shadow(-2px 4px 10px rgba(0,0,0,0.25));
+      filter: drop-shadow(-2px 4px 10px rgba(0, 0, 0, 0.25));
 
       .circle-text {
         display: block;
@@ -113,16 +113,20 @@ h3 {
 #faq {
   .faq-wrapper {
     details {
-      background-color: #F1C953;
+      background-color: #f1c953;
       border-radius: 12px;
-      margin-bottom: 32px;
+      margin-bottom: 32px;    
+
+      summary {
+        list-style: none;
+      }
     }
   }
 }
 
 @keyframes fullRotation {
   from {
-    transform: rotate(0deg); 
+    transform: rotate(0deg);
   }
   to {
     transform: rotate(359deg);

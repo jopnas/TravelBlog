@@ -46,6 +46,11 @@ h2 {
   font-weight: 700;
   font-size: 52px;
   color: #4ea487;
+
+  > img {
+    vertical-align: middle;
+    margin: -10px 15px 0 0;
+  }
 }
 
 h3 {

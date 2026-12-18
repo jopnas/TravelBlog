@@ -110,6 +110,16 @@ h3 {
   }
 }
 
+#faq {
+  .faq-wrapper {
+    details {
+      background-color: #F1C953;
+      border-radius: 12px;
+      margin-bottom: 32px;
+    }
+  }
+}
+
 @keyframes fullRotation {
   from {
     transform: rotate(0deg); 

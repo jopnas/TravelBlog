@@ -13,7 +13,6 @@ body {
   font-size: 24px;
 }
 
-
 header,
 section,
 footer {
@@ -62,7 +61,8 @@ h3 {
 
 #hero {
   .content {
-    background: transparent url("../img/hero_photo.png") no-repeat center 0 scroll;
+    background: transparent url("../img/hero_photo.png") no-repeat center 0
+      scroll;
   }
 
   .hero-text {
@@ -87,6 +87,9 @@ h3 {
       font-weight: 500;
       line-height: 110%;
       color: #54370d;
+      font-family: "Palanquin";
+      font-style: normal;
+      font-weight: 200;
     }
 
     .circle-animation {
@@ -95,7 +98,7 @@ h3 {
       right: 50px;
       width: 160px;
       height: 160px;
-      filter: drop-shadow(-2px 4px 10px rgba(0,0,0,0.25));
+      filter: drop-shadow(-2px 4px 10px rgba(0, 0, 0, 0.25));
 
       .circle-text {
         display: block;
@@ -114,94 +117,133 @@ h3 {
     }
   }
 }
-.slider-a{
-    width: 1200px;
-    height: 533px;
-    
 
+#highlights {
+  h2 {
+    padding-top: 60px;
+  }
+  p {
+    padding: 8px 0 88px 0;
+    color: #54370d;
+    line-height: 1.1;
+    font-size: 24px;
+    font-family: "Palanquin";
+    font-weight: 400;
+  }
+  .content {
     display: flex;
-    justify-content: center;
-    align-items: flex-end;
+    flex-direction: column;
+    align-items: center;
 
-    position: relative;
-    overflow: hidden;
+    .slider-a {
+      width: 1200px;
+      height: 533px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
 
-    border-top-right-radius: 100px;
-}
+      position: relative;
+      overflow: hidden;
 
-.slider-a input{
-    z-index: 2;
-    margin:0 6px 20px 6px;
+      padding: 16px 24px;
 
-}
-
-.slider-a-wrapper{
-    width: 400%;
-    height: 100%;
-
-    position: absolute;
-   
-    display: flex;
-
-transition: all 1s ease-in-out;
-
-
-    img{width: 100%;
-    height: 100%;
-object-fit: cover;
-z-index: 0;
-
-position: absolute;
-top: 0;
-left: 0;}
-
-    h2{
-font-size: 48px;
-position: relative;
-z-index: 1;
-color: white;
-padding-top: 40px;
-padding-left: 40px;
+      border-top-right-radius: 100px;
     }
 
-    p{
-font-size: 28px;
-position: relative;
-z-index: 1;
-color: white;
-padding-top: 30px;
-padding-left: 40px;
-    
-}
-}
+    .slider-a input {
+      z-index: 2;
+      margin: 0 6px 20px 6px;
+       width: 28px;
+    height: 28px;
+    cursor: pointer;
+    transition: all 0.3s;
+    }
 
-.slider-a-element{
+    .slider-a-wrapper {
+      width: 400%;
+      height: 100%;
+
+      position: absolute;
+
+      display: flex;
+
+      transition: all 1s ease-in-out;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: 0;
+
+        position: absolute;
+        top: 0;
+        left: 0;
+      }
+
+      h3 {
+        font-size: 48px;
+        color: rgb(255, 255, 255);
+        font-family: "Palanquin";
+        font-style: normal;
+        font-weight: 800;
+      }
+
+      p {
+        font-size: 28px;
+        color: white;
+        font-family: "Palanquin";
+        font-style: normal;
+        font-weight: 200;
+        padding: 6px;
+      }
+    }
+  }
+
+  .slider-a-element {
     height: 100%;
-    width: calc(100% / 4) ;
+    width: calc(100% / 4);
     position: relative;
-}
 
+    a {
+      display: block;
+      height: 100%;
+      width: 100%;
+      text-decoration: none;
+    }
+  }
+  
 
+  .slider-text {
+    background-color: rgba(0, 0, 0, 0.075);
+    backdrop-filter: blur(8px);
+    position: absolute;
+    z-index: 1;
+    top: 40px;
+    left: 24px;
+    line-height: 1.2;
+    padding: 18px;
+  }
 
-.slider-a input[value="one"]:checked~.slider-a-wrapper{
-    transform: translateX(calc(150%/4));
-}
+  .slider-a input[value="one"]:checked ~ .slider-a-wrapper {
+    transform: translateX(calc(150% / 4));
+  }
 
-.slider-a input[value="two"]:checked~.slider-a-wrapper{
-    transform: translateX(calc(50%/4));
-}
+  .slider-a input[value="two"]:checked ~ .slider-a-wrapper {
+    transform: translateX(calc(50% / 4));
+  }
 
-.slider-a input[value="three"]:checked~.slider-a-wrapper{
-    transform: translateX(calc(-50%/4));
-}
+  .slider-a input[value="three"]:checked ~ .slider-a-wrapper {
+    transform: translateX(calc(-50% / 4));
+  }
 
-.slider-a input[value="four"]:checked~.slider-a-wrapper{
-    transform: translateX(calc(-150%/4));
+  .slider-a input[value="four"]:checked ~ .slider-a-wrapper {
+    transform: translateX(calc(-150% / 4));
+  }
 }
 
 @keyframes fullRotation {
   from {
-    transform: rotate(0deg); 
+    transform: rotate(0deg);
   }
   to {
     transform: rotate(359deg);

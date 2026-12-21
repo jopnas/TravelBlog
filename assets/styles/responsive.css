@@ -6,7 +6,7 @@
   }
 }
 
-@media screen and (max-width: 660px) {
+@media screen and (max-width: 767px) {
   body {
     padding-bottom: 90px
   }
@@ -29,9 +29,5 @@
 
   .mobile-nav {
     display: flex;
-  }
-
-  #hero {
-
   }
 }

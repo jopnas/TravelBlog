@@ -22,7 +22,11 @@ footer {
 
 section {
   flex-direction: column;
-  align-items: center;
+  align-items: center;  
+
+  .content {
+    padding: 120px clamp(10px, 8.33%, 120px) 0;
+  }
 }
 
 .mobile-nav {
@@ -45,6 +49,8 @@ h2 {
   font-weight: 700;
   font-size: 52px;
   color: #4ea487;
+  text-align: center;
+  padding-bottom: 20px;
 
   > img {
     vertical-align: middle;
@@ -61,6 +67,9 @@ h3 {
 
 #hero {
   .content {
+    padding-top: 0;
+    padding-left: 0;
+    padding-right: 0;
     background: transparent url("../img/hero_photo.png") no-repeat center 0
       scroll;
   }
@@ -115,6 +124,77 @@ h3 {
         top: 50%;
         left: 50%;
         transform: translate(-50%, -50%);
+      }
+    }
+  }
+}
+
+#faq {
+  .faq-wrapper {
+    details {
+      background-color: #f1c953;
+      border-radius: 12px;
+      margin-bottom: 32px;
+      color: #54370d;
+      padding: 6px 20px;
+
+      @media (prefers-reduced-motion: no-preference) {
+        interpolate-size: allow-keywords;
+      }
+
+      summary {
+        list-style: none;
+        font-size: 24px;
+        font-weight: 700;
+        padding-bottom: 0;
+
+        cursor: pointer;
+        transition: height 0.15s ease-out;
+
+        &:after {
+          content: "";
+          background: transparent url("../img/arrow_dropdown.svg") no-repeat;
+          background-position: center;
+          display: block;
+          position: absolute;
+          width: 20px;
+          height: 15px;
+          top: 15px;
+          right: 5px;
+          transform: rotate(0deg);
+          transition: transform 0.2s linear;
+        }
+      }
+
+      &::details-content {
+        block-size: 0;
+        overflow: hidden;
+        transition:
+          content-visibility 0.2s linear allow-discrete,
+          opacity 0.2s linear,
+          block-size 0.2s linear;
+      }
+
+      > p {
+        padding: 10px;
+        margin: 5px 0 14px;
+        background-color: #fff;
+        border-radius: 5px;
+        font-size: 16px;
+        font-weight: 500;
+      }
+
+      &[open] {
+        &::details-content {
+          opacity: 1;
+          block-size: auto;
+        }
+
+        summary {
+          &:after {
+            transform: rotate(180deg);
+          }
+        }
       }
     }
   }

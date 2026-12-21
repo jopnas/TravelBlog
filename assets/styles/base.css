@@ -115,10 +115,54 @@ h3 {
     details {
       background-color: #f1c953;
       border-radius: 12px;
-      margin-bottom: 32px;    
+      margin-bottom: 32px;
+      color: #54370d;
+      padding: 6px 20px;
+      max-height: 56px;
+      overflow: hidden;
+      transition: max-height .3s linear;
 
       summary {
         list-style: none;
+        font-size: 24px;
+        font-weight: 700;
+        padding-bottom: 0;
+
+        cursor: pointer;
+        transition: height .15s ease-out;
+
+        &:after {
+          content: "";
+          background: transparent url("../img/arrow_dropdown.svg") no-repeat;
+          background-position: center;
+          display: block;
+          position: absolute;
+          width: 20px;
+          height: 15px;
+          top: 15px;
+          right: 5px;
+          transform: rotate(0deg);
+          transition: transform .1s linear;
+        }
+      }
+
+      > p {
+        padding: 10px;
+        margin: 5px 0 14px;
+        background-color: #fff;
+        border-radius: 5px;
+        font-size: 16px;
+        font-weight: 500;
+      }
+
+      &[open] {
+        max-height: 200px;
+
+        summary {
+          &:after {
+            transform: rotate(180deg);
+          }
+        }
       }
     }
   }

@@ -113,21 +113,23 @@ footer{
     height: 152px;
     width: 100%;
     background-color: rgba(78,164,135,1);
-    align-items: center;
     justify-content: center;
+    align-items: center;
     .footer{
         display: flex;
         flex-direction: row;
         justify-content: space-between;
-        padding: 60px 120px;
         align-items: center;
+        padding: clamp(30px,5.6vw,60px) clamp(24px,8.3vw,120px);
         font-size: 16px;
+        gap: 12px;
         color: white;
         .info{
             display: flex;
-            gap: 72px;
+            gap: clamp(8px,4.9vw,72px);
             .copyright{
                 display: flex;
+                align-items: center;
                 gap: 8px;
                 img{
                     height: 24px;
@@ -135,7 +137,8 @@ footer{
                 }
             }
             ul{
-                gap: 72px;
+                gap:72px;
+                align-items: center;
                 a{
                     text-decoration: none;
                     color: white;
@@ -150,10 +153,17 @@ footer{
                 height: 32px;
                 width: 32px;
             }
+            .youtube-link{
+                img{
+                    height: 32px;
+                    width: 44px;
+                }
+            }
             
         }
     }
 }
+
 @keyframes fullRotation {
   from {
     transform: rotate(0deg); 

@@ -1,5 +1,41 @@
+@media screen and (max-width: 660px) {
+    footer {
+        .footer {
+            display: flex;
+            height: 134px;
+            padding: 30px 24px;
+            .info {
+                display: flex;
+                flex-direction: column-reverse;
+                gap: unset;
+                ul {
+                    flex-direction: column;
+                    gap: unset;
+                    justify-content: flex-start;
+                    align-items: flex-start;
+                }
+            }
+            ul{
+              img{
+                height: 24px;
+                width: 24px;
+              }
+              .youtube-link{
+                img{
+                  height: 24px;
+                  width: 33px;
+                }
+              }
+            }
+            .social-media{
+              display: flex;
+              align-items: end;
+            }
+        }
+    }
+}
 @media screen and (max-width: 400px) {
-  .mobile-nav {
-    display: flex;
-  }
+    .mobile-nav {
+        display: flex;
+    }
 }

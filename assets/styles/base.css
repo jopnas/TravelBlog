@@ -25,8 +25,7 @@ section {
   align-items: center;  
 
   .content {
-    padding-left: clamp(10px, 8.33%, 120px);
-    padding-right: clamp(10px, 8.33%, 120px);
+    padding: 120px clamp(10px, 8.33%, 120px) 0;
   }
 }
 
@@ -50,6 +49,8 @@ h2 {
   font-weight: 700;
   font-size: 52px;
   color: #4ea487;
+  text-align: center;
+  padding-bottom: 20px;
 
   > img {
     vertical-align: middle;

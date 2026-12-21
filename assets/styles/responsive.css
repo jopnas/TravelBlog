@@ -5,7 +5,8 @@
 
   #hero {
     .content {
-      background: transparent url("../img/hero_photo_mobile.png") no-repeat 0 bottom scroll;
+      background: transparent url("../img/hero_photo_mobile.png") no-repeat 0
+        bottom scroll;
       background-size: cover;
     }
 
@@ -26,6 +27,13 @@
       }
     }
   }
+
+  .headline-article {
+    .content {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
 }
 
 @media screen and (max-width: 400px) {
@@ -34,14 +42,5 @@
   }
   #highlights > h2 {
     padding-bottom: 20px;
-  }
-}
-
-@media screen and (max-width: 660px) {
-  .headline-article {
-    .content {
-      flex-direction: column;
-      align-items: center;
-    }
   }
 }

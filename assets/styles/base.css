@@ -13,6 +13,10 @@ body {
     font-size: 24px;
 }
 
+main {
+    display: flex;
+    justify-content: center;
+}
 header,
 section,
 footer {
@@ -111,18 +115,58 @@ h3 {
     }
 }
 .beach-destinations {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 1100px;
     height: 538px;
+    margin-bottom: 88px;
+
+    h3 {
+        display: flex;
+        justify-content: center;
+        padding-bottom: 64px;
+    }
     .carousel {
         display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 440px;
+        align-items: center;
+        padding-right: 50px;
     }
     .carousel_element {
+        z-index: 1;
         width: 300px;
-        img{
-          height: 75%;
+        height: 90%;
+        border-radius: 16px;
+        img {
+            width: 150%;
+            height: 100%;
+            border-radius: 16px;
         }
-        
-        transform: perspective(250px) rotateY(15deg) translateX(-20px);
+
+        transform: perspective(250px) rotateY(10deg) translateX(20px);
         transform-origin: 50% 50%;
+
+        transition: all 250ms ease-in-out;
+
+        box-shadow:
+            0px 1px 1px rgba(3, 7, 18, 0.02),
+            0px 5px 4px rgba(3, 7, 18, 0.03),
+            0px 12px 9px rgba(3, 7, 18, 0.05),
+            0px 20px 15px rgba(3, 7, 18, 0.06),
+            0px 32px 24px rgba(3, 7, 18, 0.08);
+    }
+
+    .carousel_element:hover {
+        z-index: 2;
+        transform: perspective(250px) rotateY(0deg) translateX(0px) scaleX(1.2)
+            scaleY(1.2);
+    }
+
+    .carousel_element:hover ~ .carousel_element {
+        transform: perspective(250px) rotateY(-20deg) translateX(20px) scaleY(0.8) scaleX(0.8);
     }
 }
 

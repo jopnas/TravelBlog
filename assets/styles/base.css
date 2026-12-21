@@ -61,14 +61,16 @@ h3 {
   }
 
   .hero-text {
-    padding: 143px 450px 0 104px;
-    width: 647px;
+    padding: 143px 0 0 104px;
+    width: clamp(320px, 100%, 647px);
     height: 541px;
     background: transparent url("../img/hero_shape.svg") no-repeat 0 0 scroll;
 
     h1,
     p {
-      width: 345px;
+      width: 100%;
+      max-width: 345px;
+      padding-right: 20px;
     }
 
     h1 {

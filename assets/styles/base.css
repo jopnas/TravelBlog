@@ -12,7 +12,10 @@ body {
   font-family: "Palanquin", Verdana, Geneva, Tahoma, sans-serif;
   font-size: 24px;
 }
-
+/* main{
+    display: flex;
+    justify-content: center;
+} */
 
 header,
 section,
@@ -22,8 +25,8 @@ footer {
 }
 
 section {
-  flex-direction: column;
-  align-items: center;
+    flex-direction: column;
+    align-items: center;
 }
 
 .mobile-nav {
@@ -54,6 +57,7 @@ h3 {
   font-size: 32px;
   color: #54370d;
 }
+
 
 #hero {
   .content {
@@ -108,6 +112,18 @@ h3 {
       }
     }
   }
+}
+.ol-section{
+    display: flex;
+    width: 1000px;
+   
+
+.ordered-list{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 60px;
+}
 }
 
 @keyframes fullRotation {

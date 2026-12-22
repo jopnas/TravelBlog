@@ -446,10 +446,9 @@ h3 {
     color: #3D3D3D;
         font-family: "Palanquin";
         font-weight: 400;
-        font-size: 24px;
-        padding-bottom: 32px;
-        padding-top: 32px;
-  
+        font-size: clamp(15px, 12px + 0.9375vw, 24px);
+        padding-bottom: clamp(20px, 16px + 1.25vw, 32px);
+        padding-top: clamp(20px, 16px + 1.25vw, 32px);
 
     p {
       align-self: flex-start;
@@ -457,7 +456,7 @@ h3 {
     }
 
     .u-list {
-      padding-left: 28px;
+      padding-left:clamp(20px, 17.3333px + 0.8333vw, 28px);
     }
   }
   .u-list li::marker {

@@ -19,13 +19,13 @@
 
 @media screen and (max-width: 660px) {
     footer {
-		height: 134px;
+        height: 134px;
         .footer {
             display: flex;
             padding: 30px 24px;
-			ul{
-				gap: clamp(10px, 8.2857px + 0.5357vw, 16px);
-			}
+            ul {
+                gap: clamp(10px, 8.2857px + 0.5357vw, 16px);
+            }
             .info {
                 display: flex;
                 flex-direction: column-reverse;

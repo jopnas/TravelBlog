@@ -455,7 +455,7 @@ h3 {
     flex-direction: column;
     justify-content: space-between;
     height: 100%;
-    padding: 0 40px;
+    padding: 0 clamp(10px, calc(5.5dvw/2), 40px);
 
     header {
       width: 100%;
@@ -477,7 +477,7 @@ h3 {
 
     .image-wrapper {
       overflow: hidden;
-      border-radius: 53px;
+      border-radius: clamp(10px, calc(2dvw), 53px);
       box-shadow: -2px 4px 12px rgba(0, 0, 0, 0.25);
 
       img {

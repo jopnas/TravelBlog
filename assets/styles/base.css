@@ -455,8 +455,8 @@ h3 {
     flex-direction: column;
     justify-content: space-between;
     height: 100%;
-    padding: 0 40px;    
-    
+    padding: 0 40px;
+
     header {
       width: 100%;
       padding-bottom: 25px;
@@ -477,14 +477,12 @@ h3 {
 
     .image-wrapper {
       overflow: hidden;
-      width: 519px;
-      padding-bottom: calc(471%/519%);
       border-radius: 53px;
-      filter: drop-shadow(-2px 4px 12px rgba(0, 0, 0, 0.25));
+      box-shadow: -2px 4px 12px rgba(0, 0, 0, 0.25);
 
       img {
-        position: absolute;
         display: block;
+        width: 100%;
         max-width: 100%;
       }
     }
@@ -493,6 +491,20 @@ h3 {
   &.two-col {
     .tile {
       flex: 1 1 0px;
+
+      .image-wrapper {
+        overflow: hidden;
+        flex: 0 1 30dvw;
+        max-height: 460px;
+        background-color: #fff;
+
+        img {
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          transform: translate(-50%, -50%);
+        }
+      }
     }
   }
 }

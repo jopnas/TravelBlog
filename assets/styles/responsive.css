@@ -1,3 +1,22 @@
+@media screen and (max-width: 786px) {
+    footer {
+        .footer {
+            ul {
+                img {
+                    height: 24px;
+                    width: 24px;
+                }
+                .youtube-link {
+                    img {
+                        height: 24px;
+                        width: 33px;
+                    }
+                }
+            }
+        }
+    }
+}
+
 @media screen and (max-width: 660px) {
     footer {
         .footer {
@@ -15,18 +34,7 @@
                     align-items: flex-start;
                 }
             }
-            ul {
-                img {
-                    height: 24px;
-                    width: 24px;
-                }
-                .youtube-link {
-                    img {
-                        height: 24px;
-                        width: 33px;
-                    }
-                }
-            }
+
             .social-media {
                 position: relative;
                 bottom: -30px;
@@ -36,6 +44,13 @@
     }
 }
 @media screen and (max-width: 400px) {
+    footer {
+        .footer {
+            ul {
+                gap: 4px;
+            }
+        }
+    }
     .mobile-nav {
         position: absolute;
     }

@@ -1,5 +1,66 @@
+@media screen and (max-width: 660px) {
+    .mobile-carousel {
+        display: flex;
+        height: 441px;
+        width: 345px;
+        justify-content: center;
+        position: relative;
+        align-items: flex-end;
+		overflow: visible;
+    }
+    input {
+        z-index: 2;
+    }
+
+    .mobile-carousel input[value="one"]:checked ~ .carousel-wrapper {
+        transform: translateX(calc(200% / 5));
+    }
+    .mobile-carousel input[value="two"]:checked ~ .carousel-wrapper {
+        transform: translateX(calc(100% / 5));
+    }
+    .mobile-carousel input[value="three"]:checked ~ .carousel-wrapper {
+        transform: translateX(0);
+    }
+    .mobile-carousel input[value="four"]:checked ~ .carousel-wrapper {
+        transform: translateX(calc(-100% / 5));
+    }
+    .mobile-carousel input[value="five"]:checked ~ .carousel-wrapper {
+        transform: translateX(calc(-200% / 5));
+    }
+    .carousel-wrapper {
+        z-index: 1;
+        display: flex;
+        width: 500%;
+        height: 100%;
+        position: absolute;
+        align-items: center;
+        border-radius: 16px;
+        transition: all 1s ease-in-out;
+
+        .mobile-carousel-img {
+            height: 100%;
+            width: calc(90% / 5);
+            border-radius: 16px;
+            transform: perspective(250px) rotateY(-10deg) translateX(20px) scaleX(0.8) scaleY(0.8);
+            transform-origin: 50% 50%;
+        }
+    }
+    .beach-destinations {
+        h3 {
+            padding-bottom: 10px;
+        }
+        .carousel {
+            display: none;
+        }
+        .content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+    }
+}
 @media screen and (max-width: 400px) {
-  .mobile-nav {
-    display: flex;
-  }
+    .mobile-nav {
+        display: flex;
+    }
 }

@@ -1,3 +1,37 @@
+@media screen and (max-width: 1460px) {
+  header {
+    .content {
+      padding: 0 20px;
+    }
+  }
+}
+
+@media screen and (max-width: 767px) {
+  body {
+    padding-bottom: 90px
+  }
+
+  header { 
+    height: 70px;
+
+    .content {
+      justify-content: center;
+
+      .logo img {
+        height: 56px;
+      }
+
+      nav {
+        display: none;
+      }
+    }
+  }
+  
+  .text-section:nth-of-type(2) {
+    display: none;
+  }
+}
+
 @media screen and (max-width: 660px) {
   .mobile-nav {
     display: flex;

@@ -20,6 +20,42 @@ footer {
   width: 100%;
 }
 
+header {
+  height: 130px;
+  background-color: #4ea487;
+  justify-content: center;
+
+  .content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 100px;
+    padding: 0;
+
+    .logo img {
+      vertical-align: middle;
+    }
+  }
+}
+
+nav {
+  ul {
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+    align-items: center;
+    gap: 70px;
+
+    a {
+      text-decoration: none;
+      font-family: "Arima";
+      font-size: 24px;
+      font-weight: 700;
+      color: #f8f5eb;
+    }
+  }
+}
+
 section {
   flex-direction: column;
   align-items: center;
@@ -31,6 +67,29 @@ section {
 
 .mobile-nav {
   display: none;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 90px;
+  background-color: #f1c953;
+
+  nav {
+    width: min(100%, 334px);
+    height: 34px;
+
+    ul {
+      display: flex;
+      width: 100%;
+      flex-direction: row;
+      justify-content: space-evenly;
+      align-items: center;
+      list-style-type: none;
+      gap: unset;
+    }
+  }
 }
 
 .content {
@@ -336,18 +395,13 @@ h3 {
 }
 
 .headline-article {
-  width: 100%;
-  max-width: 1440px;
-  display: flex;
-  justify-content: center;
-  padding-bottom: 88px;
 
   .content {
-    width: 100%;
     height: auto;
     display: flex;
     justify-content: space-between;
-    align-items: stretch;
+    align-items: center;
+    padding-bottom: clamp(36px, 32px + 1.25vw, 48px);
 
     .article-header-text {
       width: 100%;
@@ -355,46 +409,52 @@ h3 {
       height: auto;
       padding-right: 15px;
 
-      .subcaption {
-        color: #4ea487;
-        font-family: "Palanquin";
-        font-style: normal;
-        font-weight: 600;
-        font-size: clamp(20px, 3vw, 40px);
-        padding-bottom: 8px;
+      h1 {
+        font-size: clamp(40px, 32px + 2.5vw, 64px);
         line-height: 1.2;
       }
+    }
 
-      p {
-        font-size: clamp(16px, 15.1429px + 0.8929vw, 28px);
-        color: #54370d;
-        font-family: "Palanquin";
-        font-weight: 400;
-        line-height: 1.2;
-        padding-top: 8px;
+    .subcaption {
+      color: #4ea487;
+      font-family: "Palanquin";
+      font-style: normal;
+      font-weight: 600;
+      font-size: clamp(20px, 3vw, 40px);
+      padding-bottom: 8px;
+      line-height: 1.2;
+    }
+
+    p {
+      font-size: clamp(16px, 15.1429px + 0.8929vw, 28px);
+      color: #54370d;
+      font-family: "Palanquin";
+      font-weight: 400;
+      line-height: 1.2;
+      padding-top: 8px;
+      
+    }
+
+    .metadaten {
+      margin-top: clamp(18px, 16px + 1.875vw, 40px);
+      margin-bottom: clamp(18px, 16px + 1.875vw, 40px);
+      display: flex;
+      justify-content: flex-start;
+      gap: clamp(5px, 2.758px + 2.2845vw, 30px);
+      align-items: flex-end;
+      font-size: 16px;
+      font-family: "Palanquin";
+      font-weight: 400;
+      color: #54370d;
+      line-height: 1.2;
+      flex-wrap: wrap;
+      > div {
+        white-space: nowrap;
       }
-
-      .metadaten {
-        margin-top: clamp(18px, 16px + 1.875vw, 40px);
-        margin-bottom: clamp(18px, 16px + 1.875vw, 40px);
-        display: flex;
-        justify-content: flex-start;
-        gap: clamp(5px, 2.758px + 2.2845vw, 30px);
-        align-items: flex-end;
-        font-size: 16px;
-        font-family: "Palanquin";
-        font-weight: 400;
-        color: #54370d;
-        line-height: 1.2;
-        flex-wrap: wrap;
-        > div {
-          white-space: nowrap;
-        }
-        img {
-          width: clamp(8px, 5.3666px + 0.8307vw, 16px);
-          height: clamp(12px, 10.0249px + 0.6231vw, 18px);
-          vertical-align: middle;
-        }
+      img {
+        width: clamp(8px, 5.3666px + 0.8307vw, 16px);
+        height: clamp(12px, 10.0249px + 0.6231vw, 18px);
+        vertical-align: middle;
       }
     }
 
@@ -434,6 +494,21 @@ h3 {
         text-align: left;
         line-height: 1.2;
       }
+    }
+  }
+}
+
+.text-section {
+  .content {
+    padding-bottom: 0;
+    padding-top: 0;
+ 
+
+    p {
+      font-size: clamp(16px, 13.3333px + 0.8333vw, 24px);
+      font-family: "Palanquin";
+      font-weight: 400;
+      color: #54370d;
     }
   }
 }

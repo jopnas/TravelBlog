@@ -7,7 +7,7 @@
             .info {
                 display: flex;
                 flex-direction: column-reverse;
-                gap: unset;
+                gap: 6px;
                 ul {
                     flex-direction: column;
                     gap: unset;
@@ -15,27 +15,28 @@
                     align-items: flex-start;
                 }
             }
-            ul{
-              img{
-                height: 24px;
-                width: 24px;
-              }
-              .youtube-link{
-                img{
-                  height: 24px;
-                  width: 33px;
+            ul {
+                img {
+                    height: 24px;
+                    width: 24px;
                 }
-              }
+                .youtube-link {
+                    img {
+                        height: 24px;
+                        width: 33px;
+                    }
+                }
             }
-            .social-media{
-              display: flex;
-              align-items: end;
+            .social-media {
+                position: relative;
+                bottom: -30px;
+                right: 0px;
             }
         }
     }
 }
 @media screen and (max-width: 400px) {
     .mobile-nav {
-        display: flex;
+        position: absolute;
     }
 }

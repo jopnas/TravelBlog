@@ -440,6 +440,33 @@ h3 {
 }
 
 
+.unordered-list {
+  .content {
+    width: 100%;
+    color: #3D3D3D;
+        font-family: "Palanquin";
+        font-weight: 400;
+        font-size: 24px;
+        padding-bottom: 32px;
+        padding-top: 32px;
+  
+
+    p {
+      align-self: flex-start;
+      padding-bottom: 15px;
+    }
+
+    .u-list {
+      padding-left: 28px;
+    }
+  }
+  .u-list li::marker {
+    font-size: 8px;
+    color: #3d3d3d;
+  }
+}
+
+
 @keyframes fullRotation {
   from {
     transform: rotate(0deg);

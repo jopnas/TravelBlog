@@ -470,6 +470,7 @@ h3 {
         border-radius: 50%;
         background-color: #3d3d3d;
         margin-right: 12px;
+        margin-top: -4px;
         vertical-align: middle;
       }
     }

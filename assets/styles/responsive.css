@@ -8,10 +8,10 @@
 
 @media screen and (max-width: 767px) {
   body {
-    padding-bottom: 90px
+    padding-bottom: 90px;
   }
 
-  header { 
+  header {
     height: 70px;
 
     .content {
@@ -26,7 +26,7 @@
       }
     }
   }
-  
+
   .text-section:nth-of-type(2) {
     display: none;
   }
@@ -68,12 +68,35 @@
       align-items: center;
     }
   }
+
+  #contact-form {
+    .content {
+      .contact-info {
+        p {
+          display: none;
+        }
+      }
+    }
+  }
+
+  #contact-form {
+    .content {
+      form {
+        .input-fields {
+          .first-row {
+            flex-wrap: wrap;
+          }
+        }
+      }
+    }
+  }
 }
 
 @media screen and (max-width: 400px) {
   #highlights > p {
     display: none;
   }
+
   #highlights > h2 {
     padding-bottom: 20px;
   }

@@ -512,6 +512,8 @@ h3 {
 
 #contact-form {
   .content {
+    padding-top: clamp(80px, 66.6667px + 4.1667vw, 120px);
+    padding-bottom: clamp(80px, 66.6667px + 4.1667vw, 120px);
     .contact-info {
       h2 {
         font-size: clamp(36px, 30.6667px + 1.6667vw, 52px);
@@ -528,16 +530,88 @@ h3 {
       }
     }
 
-    form{
-       color: #54370d;
-        font-size: 24px;
-        font-family: "Palanquin";
-        font-weight: 500;
+    form {
+      color: #54370d;
+      font-size: 24px;
+      font-family: "Palanquin";
+      font-weight: 500;
 
-      .input-fields{
-       
+      .input-fields {
+        display: flex;
+        flex-direction: column;
+        gap: 64px;
+        text-align: left;
+        padding-bottom: 16px;
 
-        .first-row{}
+        .first-row {
+          width: 100%;
+          display: flex;
+          gap: 60px;
+         
+        }
+
+        .field {
+          width: 100%;
+          display: flex;
+          flex-direction: column;
+          gap: 20px;
+
+          input {
+            border: none;
+            border-bottom: solid 1px;
+          }
+        }
+      }
+
+      .form-approval {
+        width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+        .checkbox {
+          display: flex;
+          justify-content: center;
+          gap: 10px;
+          align-items: center;
+
+          input{
+            width: 18px;
+            height: 18px;
+            appearance: none;
+             border: 2px solid #54370D;
+             border-radius: 3px;
+             
+          }
+
+          p {
+            color: #54370d;
+            font-size: 15px;
+            font-family: "Palanquin";
+            font-weight: 400;
+
+            a {
+              text-decoration-line: none;
+              color: #4ea487;
+            }
+          }
+        }
+        button {
+          width: 139px;
+          height: 48px;
+          font-size: 24px;
+          font-family: "Arima";
+          font-weight: 600;
+          color: #737373;
+          border: 1px solid #737373;
+          border-radius: 40px;
+          display: flex;
+         justify-content: center;
+          align-items: center;
+          margin-top: clamp(40px, 33.3333px + 2.0833vw, 60px);
+          
+
+        }
       }
     }
   }

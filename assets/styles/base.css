@@ -133,8 +133,6 @@ h3 {
         height: clamp(15px, calc(13.571px + 0.446vw), 20px);
         cursor: pointer;
         margin: 7px;
-        cursor: pointer;
-    
     }
 
     h3 {

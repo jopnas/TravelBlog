@@ -1,5 +1,129 @@
-@media screen and (max-width: 400px) {
+@media screen and (max-width: 1460px) {
+  header {
+    .content {
+      padding: 0 20px;
+    }
+  }
+}
+
+@media screen and (max-width: 767px) {
+  body {
+    padding-bottom: 90px
+  }
+
+  header { 
+    height: 70px;
+
+    .content {
+      justify-content: center;
+
+      .logo img {
+        height: 56px;
+      }
+
+      nav {
+        display: none;
+      }
+    }
+  }   
+  
+  footer {
+        .footer {
+            ul {
+                img {
+                    height: 24px;
+                    width: 24px;
+                }
+                .youtube-link {
+                    img {
+                        height: 24px;
+                        width: 33px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 660px) {
+  footer {
+      height: 134px;
+      .footer {
+          display: flex;
+          padding: 30px 24px;
+          ul {
+              gap: clamp(10px, 8.2857px + 0.5357vw, 16px);
+          }
+          .info {
+              display: flex;
+              flex-direction: column-reverse;
+              gap: 6px;
+              ul {
+                  flex-direction: column;
+                  gap: unset;
+                  justify-content: flex-start;
+                  align-items: flex-start;
+              }
+          }
+
+          .social-media {
+              position: relative;
+              bottom: -30px;
+              right: 0px;
+          }
+      }
+  }  
+  
   .mobile-nav {
     display: flex;
+  }
+
+  #hero {
+    .content {
+      background: transparent url("../img/hero_photo_mobile.png") no-repeat 0
+        bottom scroll;
+      background-size: cover;
+    }
+
+    .hero-text {
+      background: transparent url("../img/hero_shape_mobile.svg") no-repeat 0 0
+        scroll;
+
+      h1,
+      p {
+        display: none;
+      }
+
+      .circle-animation {
+        right: auto;
+        bottom: auto;
+        top: 120px;
+        left: 70px;
+      }
+    }
+  }
+
+  .headline-article {
+    .content {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+}
+
+@media screen and (max-width: 400px) {
+  footer {
+      .footer {
+          ul {
+              gap: 4px;
+          }
+      }
+  }
+
+  #highlights > p {
+    display: none;
+  }
+  #highlights > h2 {
+    padding-bottom: 20px;
   }
 }

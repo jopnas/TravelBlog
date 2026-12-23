@@ -13,6 +13,16 @@ body {
   font-size: 24px;
 }
 
+a {
+  text-decoration: none;
+  color: var(--color-primary-green);
+
+  &:hover {
+    font-weight:600;
+    /* filter: drop-shadow(0 0 1px var(--color-primary-green)); */
+  }
+}
+
 header,
 section,
 footer {
@@ -554,8 +564,8 @@ h3 {
 
 .text-section {
   .content {
-    padding-bottom: 0;
     padding-top: 0;
+    padding-bottom: 30px;
 
     p {
       font-size: clamp(16px, 13.3333px + 0.8333vw, 24px);
@@ -609,7 +619,7 @@ h3 {
     padding-top: 25px;
     padding-bottom: 25px;
   }
-  
+
   video {
     width: 100%;
     border-radius: 30px;

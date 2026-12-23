@@ -1,8 +1,7 @@
 @media screen and (max-width: 660px) {
     .mobile-carousel {
         display: flex;
-        height: 293px;
-        width: 200px;
+        height: 100%;
         justify-content: center;
         position: relative;
         align-items: flex-end;
@@ -12,13 +11,12 @@
             z-index: 1;
             display: flex;
             width: 500%;
-            height: 293px;
+            height: 100%;
             position: absolute;
-            align-items: center;
-            justify-content: center;
             border-radius: 16px;
             transition: all 1s ease-in-out;
 			padding-bottom: 64px;
+            justify-content: center;
             .mobile-carousel-img {
                 height: 100%;
                 border-radius: 16px;
@@ -37,7 +35,7 @@
     }
    
     .mobile-carousel input[value="one"]:checked ~ .carousel-wrapper {
-        transform: translateX(calc(160% / 5));
+        transform: translateX(calc(300% / 5));
         .img-one {
             transform: perspective(250px) rotateY(0deg) translateX(0px)
                 scaleX(1) scaleY(1);
@@ -49,7 +47,7 @@
         }
     }
     .mobile-carousel input[value="two"]:checked ~ .carousel-wrapper {
-        transform: translateX(calc(80% / 5));
+        transform: translateX(calc(150% / 5));
         .img-two {
             transform: perspective(250px) rotateY(0deg) translateX(0px)
                 scaleX(1) scaleY(1);
@@ -73,7 +71,7 @@
         }
     }
     .mobile-carousel input[value="four"]:checked ~ .carousel-wrapper {
-        transform: translateX(calc(-80% / 5));
+        transform: translateX(calc(-140% / 5));
         .img-four {
             transform: perspective(250px) rotateY(0deg) translateX(0px)
                 scaleX(1) scaleY(1);
@@ -85,9 +83,9 @@
         }
     }
     .mobile-carousel input[value="five"]:checked ~ .carousel-wrapper {
-        transform: translateX(calc(-160% / 5));
+        transform: translateX(calc(-300% / 5));
         .img-five {
-            transform: perspective(0px) rotateY(0deg) translateX(0px)
+            transform: perspective(250px) rotateY(0deg) translateX(0px)
                 scaleX(1) scaleY(1);
         }
     }
@@ -96,11 +94,14 @@
 		height: 441px;
         width: 345px;
 		transition: all 255ms ease-in-out;
+        margin-bottom: 0px;
+        justify-content: center;
+        align-items: center;
 		input{
 			z-index: 2;
 		}
         h3 {
-			font-size: clamp(18px, 14.5714px + 1.0714vw, 25px);
+			font-size: clamp(20px, 6.8235px + 4.1176vw, 34px);
 			white-space: nowrap;
         }
         .carousel {
@@ -110,6 +111,7 @@
             display: flex;
             flex-direction: column;
             align-items: center;
+            
         }
     }
 }

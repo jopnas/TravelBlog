@@ -79,18 +79,25 @@
     }
   }
 
-  #contact-form {
-    .content {
-      form {
-        .input-fields {
-          .first-row {
-            flex-wrap: wrap;
-          }
+#contact-form {
+  .content {
+    .contact-info {
+      p {
+        display: none;
+      }
+    }
+
+    form {
+      .input-fields {
+        .first-row {
+          flex-wrap: wrap;
         }
       }
     }
   }
 }
+  }
+
 
 @media screen and (max-width: 400px) {
   #highlights > p {

@@ -547,7 +547,6 @@ h3 {
           width: 100%;
           display: flex;
           gap: 60px;
-         
         }
 
         .field {
@@ -558,37 +557,46 @@ h3 {
 
           input {
             border: none;
-            border-bottom: solid 1px;
+            border-bottom: solid 1px #54370d;
+            color: #4ea487;
+            padding-bottom: 12px;
+            font-size: 24px;
+            font-family: "Palanquin";
+            font-weight: 500;
+            line-height: 1.25;
           }
+        }
+
+        .field input:focus {
+          outline: none;
         }
       }
 
       .form-approval {
         width: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
 
         .checkbox {
-          display: flex;
-          justify-content: center;
-          gap: 10px;
-          align-items: center;
-
-          input{
+          input {
             width: 18px;
             height: 18px;
-            appearance: none;
-             border: 2px solid #54370D;
-             border-radius: 3px;
-             
+            display: block;
+            border-radius: 3px;
+            position: absolute;
+            top: 6px;
+            left: 0;
           }
 
-          p {
+          label {
             color: #54370d;
             font-size: 15px;
             font-family: "Palanquin";
             font-weight: 400;
+            display: block;
+            padding-left: 25px;
+            
 
             a {
               text-decoration-line: none;
@@ -606,11 +614,9 @@ h3 {
           border: 1px solid #737373;
           border-radius: 40px;
           display: flex;
-         justify-content: center;
+          justify-content: center;
           align-items: center;
           margin-top: clamp(40px, 33.3333px + 2.0833vw, 60px);
-          
-
         }
       }
     }

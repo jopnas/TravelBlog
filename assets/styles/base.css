@@ -607,18 +607,26 @@ h3 {
         button {
           width: 139px;
           height: 48px;
+          background-color: #4EA487;
           font-size: 24px;
           font-family: "Arima";
           font-weight: 600;
-          color: #737373;
-          border: 1px solid #737373;
+          color: #F1C953;
           border-radius: 40px;
           display: flex;
           justify-content: center;
           align-items: center;
           margin-top: clamp(40px, 33.3333px + 2.0833vw, 60px);
         }
+        :hover {
+        background-color: #4EA487; 
+        text-shadow: -2px 2px 4px rgba(0, 0, 0, 0.25);
+        transition: all 0.3s ease;
       }
+      button:active {
+        background-color: transparent;
+        color: #737373;
+        border: 1px solid #737373;
     }
   }
 }

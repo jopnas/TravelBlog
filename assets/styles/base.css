@@ -1,23 +1,23 @@
 * {
-    position: relative;
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    border: initial;
-    background-color: initial;
-    scroll-behavior: smooth;
+  position: relative;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  border: initial;
+  background-color: initial;
+  scroll-behavior: smooth;
 }
 
 body {
-    font-family: "Palanquin", Verdana, Geneva, Tahoma, sans-serif;
-    font-size: 24px;
+  font-family: "Palanquin", Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 24px;
 }
 
 header,
 section,
 footer {
-    display: flex;
-    width: 100%;
+  display: flex;
+  width: 100%;
 }
 
 header {
@@ -66,57 +66,57 @@ section {
 }
 
 footer {
-    height: 152px;
-    width: 100%;
-    background-color: rgba(78, 164, 135, 1);
-    justify-content: center;
+  height: 152px;
+  width: 100%;
+  background-color: rgba(78, 164, 135, 1);
+  justify-content: center;
+  align-items: center;
+  .footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
     align-items: center;
-    .footer {
+    padding: clamp(30px, 5.6vw, 60px) clamp(24px, 8.3vw, 120px);
+    font-size: 16px;
+    gap: 12px;
+    color: white;
+    .info {
+      display: flex;
+      gap: clamp(8px, 4.9vw, 72px);
+      white-space: nowrap;
+      .copyright {
         display: flex;
-        flex-direction: row;
-        justify-content: space-between;
         align-items: center;
-        padding: clamp(30px, 5.6vw, 60px) clamp(24px, 8.3vw, 120px);
-        font-size: 16px;
-        gap: 12px;
-        color: white;
-        .info {
-            display: flex;
-            gap: clamp(8px, 4.9vw, 72px);
-            white-space: nowrap;
-            .copyright {
-                display: flex;
-                align-items: center;
-                gap: 8px;
-                img {
-                    height: 24px;
-                    width: 24px;
-                }
-            }
-            ul {
-                gap: 72px;
-                align-items: center;
-                a {
-                    text-decoration: none;
-                    color: white;
-                }
-            }
+        gap: 8px;
+        img {
+          height: 24px;
+          width: 24px;
         }
-        ul {
-            display: flex;
-            list-style-type: none;
-            gap: 16px;
-            img {
-                height: 32px;
-                width: 32px;
-            }
-            .youtube-link {
-                img {
-                    width: 44px;
-                    height: 32px;
-                }
-            }
       }
+      ul {
+        gap: 72px;
+        align-items: center;
+        a {
+          text-decoration: none;
+          color: white;
+        }
+      }
+    }
+    ul {
+      display: flex;
+      list-style-type: none;
+      gap: 16px;
+      img {
+        height: 32px;
+        width: 32px;
+      }
+      .youtube-link {
+        img {
+          width: 44px;
+          height: 32px;
+        }
+      }
+    }
   }
 }
 
@@ -148,14 +148,14 @@ footer {
 }
 
 .content {
-    width: clamp(320px, 100%, 1440px);
+  width: clamp(320px, 100%, 1440px);
 }
 
 h1 {
-    font-family: "Arima";
-    font-weight: 700;
-    font-size: 64px;
-    color: #f1c953;
+  font-family: "Arima";
+  font-weight: 700;
+  font-size: 64px;
+  color: #f1c953;
 }
 
 h2 {
@@ -173,10 +173,10 @@ h2 {
 }
 
 h3 {
-    font-family: "Arima";
-    font-weight: 600;
-    font-size: 32px;
-    color: #54370d;
+  font-family: "Arima";
+  font-weight: 600;
+  font-size: 32px;
+  color: #54370d;
 }
 
 #hero {
@@ -240,6 +240,7 @@ h3 {
         transform: translate(-50%, -50%);
       }
     }
+  }
 }
 
 #faq {
@@ -449,7 +450,6 @@ h3 {
 }
 
 .headline-article {
-
   .content {
     height: auto;
     display: flex;
@@ -486,7 +486,6 @@ h3 {
       font-weight: 400;
       line-height: 1.2;
       padding-top: 8px;
-      
     }
 
     .metadaten {
@@ -556,7 +555,6 @@ h3 {
   .content {
     padding-bottom: 0;
     padding-top: 0;
- 
 
     p {
       font-size: clamp(16px, 13.3333px + 0.8333vw, 24px);

@@ -261,6 +261,7 @@ h3 {
         font-size: 24px;
         font-weight: 700;
         padding-bottom: 0;
+        padding-right: 30px;
 
         cursor: pointer;
         transition: height 0.15s ease-out;

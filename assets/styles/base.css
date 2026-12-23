@@ -139,12 +139,13 @@ h3 {
 
     h3 {
         text-align: center;
+        padding-bottom: 24px;
     }
     .carousel {
         display: flex;
         justify-content: center;
         align-items: center;
-        height: clamp(350px, 37.2dvw, 440px);
+        /* height: clamp(350px, 37.2dvw, 440px); */
         align-items: center;
         padding-right: 60px;
         width: 100%;

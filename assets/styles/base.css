@@ -462,9 +462,9 @@ h3 {
       padding-bottom: 25px;
       text-align: center;
       font-family: "Arima";
-      font-size: 32px;
       font-weight: 600;
       color: #54370d;
+      font-size: clamp(20px, 16.5714px + 1.0714vw, 32px);
     }
 
     figcaption {
@@ -472,7 +472,7 @@ h3 {
       padding-bottom: 25px;
       font-family: "Palanquin";
       font-weight: 400;
-      font-size: 24px;
+      font-size: clamp(15px, 12px + 0.9375vw, 24px);
     }
 
     .image-wrapper {

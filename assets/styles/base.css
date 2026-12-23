@@ -553,7 +553,10 @@ h3 {
 }
 
 .video {
-  padding-bottom: 25px;
+  .content {
+    padding-top: 25px;
+    padding-bottom: 25px;
+  }
   
   video {
     width: 100%;

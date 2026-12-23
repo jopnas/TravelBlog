@@ -612,13 +612,14 @@ h3 {
     position: relative;
     justify-content: center;
     align-items: center;
+    padding-bottom: 64px;
 
     figure {
         display: flex;
         z-index: 2;
         position: absolute;
-        top: -60px;
-        left: max(-20px,-70px);
+        top: -70px;
+        left: clamp(-2px,-5vw,-70px);
         flex-direction: row;
         font-size: 28px;
         font-weight: bold;
@@ -645,6 +646,10 @@ h3 {
         justify-content: center;
         border-radius: 30px;
         background-color: rgba(78, 164, 135, 0.2);
+        a{
+          text-decoration: none;
+          color: #4ea487;
+        }
     }
 }
 

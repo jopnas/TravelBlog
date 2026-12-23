@@ -605,6 +605,18 @@ h3 {
   }
 }
 
+.video {
+  .content {
+    padding-top: 25px;
+    padding-bottom: 25px;
+  }
+  
+  video {
+    width: 100%;
+    border-radius: 30px;
+  }
+}
+
 @keyframes fullRotation {
   from {
     transform: rotate(0deg);

@@ -601,6 +601,8 @@ h3 {
             a {
               text-decoration-line: none;
               color: #4ea487;
+              /* font-family: "Palanquin";
+      font-weight: 500; */
             }
           }
         }
@@ -639,3 +641,4 @@ h3 {
     transform: rotate(359deg);
   }
 }
+  }}

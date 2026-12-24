@@ -579,14 +579,36 @@ h3 {
         align-items: center;
 
         .checkbox {
+          position: relative;
+          z-index: 100;
           input {
-            width: 18px;
-            height: 18px;
+            width: 20px;
+            height: 20px;
             display: block;
-            border-radius: 3px;
+
             position: absolute;
+            border: 2px solid #54370d;
+            border-radius: 3px;
+            background-color: white;
             top: 6px;
             left: 0;
+            appearance: none;
+          }
+
+          input:hover {
+            background-color: #f1c953;
+          }
+          input:checked{ background-color: #4ea487;}
+
+          input:checked::after {
+            position: absolute; 
+            top: -3px; 
+            left: 2px;
+            content: "\2713";
+           font-weight: bold;
+            color: #f1c953;
+            font-size: 14px;
+           
           }
 
           label {
@@ -596,49 +618,58 @@ h3 {
             font-weight: 400;
             display: block;
             padding-left: 25px;
-            
+            cursor: pointer;
 
             a {
               text-decoration-line: none;
               color: #4ea487;
-              /* font-family: "Palanquin";
-      font-weight: 500; */
+              font-size: 15px;
+              font-family: "Palanquin";
+              font-weight: 400;
+            }
+            a:hover {
+              font-weight: 700;
+              cursor: pointer;
             }
           }
         }
+
         button {
           width: 139px;
           height: 48px;
-          background-color: #4EA487;
+          background-color: #4ea487;
           font-size: 24px;
           font-family: "Arima";
           font-weight: 600;
-          color: #F1C953;
+          color: #f1c953;
           border-radius: 40px;
           display: flex;
           justify-content: center;
           align-items: center;
           margin-top: clamp(40px, 33.3333px + 2.0833vw, 60px);
+          cursor: pointer;
         }
-        :hover {
-        background-color: #4EA487; 
-        text-shadow: -2px 2px 4px rgba(0, 0, 0, 0.25);
-        transition: all 0.3s ease;
+
+        button:hover {
+          background-color: #4ea487;
+          text-shadow: -2px 2px 4px rgba(0, 0, 0, 0.25);
+          transition: all 0.3s ease;
+        }
+        button:active {
+          background-color: transparent;
+          color: #737373;
+          border: 1px solid #737373;
+        }
       }
-      button:active {
-        background-color: transparent;
-        color: #737373;
-        border: 1px solid #737373;
+    }
+
+    @keyframes fullRotation {
+      from {
+        transform: rotate(0deg);
+      }
+      to {
+        transform: rotate(359deg);
+      }
     }
   }
 }
-
-@keyframes fullRotation {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(359deg);
-  }
-}
-  }}

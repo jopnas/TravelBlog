@@ -879,6 +879,7 @@ h3 {
 
         ol {
           padding-left: clamp(15px, 10px + 1.5625vw, 30px);
+          
           li {
             padding-left: 4px;
           }

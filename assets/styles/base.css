@@ -247,19 +247,15 @@ h3 {
     }
 }
 .beach-destinations {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    max-width: 1100px;
-    width: 80dvw;
-    height: clamp(440px, 328.312px + 14.5617vw, 538px);
-    margin-bottom: 24px;
     .content {
-        height: 100%;
+        height: clamp(440px, 328.312px + 14.5617vw, 538px);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
     }
     .mobile-carousel input:checked {
-        background-color: rgba(78, 164, 135, 1);
         width: clamp(20px, calc(17.714px + 0.714vw), 28px);
+        background-color: rgba(78, 164, 135, 1);
     }
     input {
         z-index: 2;
@@ -280,8 +276,8 @@ h3 {
     .carousel {
         display: flex;
         align-items: center;
-        padding-right: 60px;
-        width: 100%;
+        left: -54px;
+        width: clamp(660px, calc(100% - 100px), 1100px);
     }
     .carousel_element {
         z-index: 1;

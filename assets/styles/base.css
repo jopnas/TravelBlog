@@ -879,11 +879,23 @@ h3 {
 
         ol {
           padding-left: clamp(15px, 10px + 1.5625vw, 30px);
-          
+
           li {
             padding-left: 4px;
           }
         }
+      }
+    }
+
+    .video {
+      .content {
+        padding-top: 25px;
+        padding-bottom: 25px;
+      }
+
+      video {
+        width: 100%;
+        border-radius: 30px;
       }
     }
 

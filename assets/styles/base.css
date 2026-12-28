@@ -20,7 +20,7 @@ body > footer {
   width: 100%;
 }
 
-header {
+body > header {
   height: 130px;
   background-color: #4ea487;
   justify-content: center;
@@ -59,10 +59,6 @@ nav {
 section {
   flex-direction: column;
   align-items: center;
-}
-
-.mobile-carousel {
-  display: none;
 
   .content {
     padding: 120px clamp(10px, 8.33%, 120px) 0;
@@ -244,72 +240,6 @@ h3 {
         transform: translate(-50%, -50%);
       }
     }
-  }
-}
-.beach-destinations {
-  padding-bottom: 160px;
-  .content {
-    height: clamp(440px, 328.312px + 14.5617vw, 538px);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-  }
-  .mobile-carousel input:checked {
-    width: clamp(20px, calc(17.714px + 0.714vw), 28px);
-    background-color: rgba(78, 164, 135, 1);
-  }
-  input {
-    z-index: 2;
-    margin: 0 6px 20px 6px;
-    width: clamp(15px, calc(13.571px + 0.446vw), 20px);
-    height: clamp(15px, calc(13.571px + 0.446vw), 20px);
-    cursor: pointer;
-    transition: all 0.3s;
-    appearance: none;
-    border-radius: 999px;
-    background-color: rgba(78, 164, 135, 0.3);
-  }
-
-  h3 {
-    text-align: center;
-    padding-bottom: 36px;
-  }
-  .carousel {
-    display: flex;
-    align-items: center;
-    left: -54px;
-    width: clamp(660px, calc(100% - 100px), 1100px);
-  }
-  .carousel_element {
-    z-index: 1;
-    width: 300px;
-    border-radius: 16px;
-    img {
-      width: 150%;
-      border-radius: 16px;
-      box-shadow:
-        0px 1px 1px rgba(3, 7, 18, 0.02),
-        0px 5px 4px rgba(3, 7, 18, 0.03),
-        0px 12px 9px rgba(3, 7, 18, 0.05),
-        0px 20px 15px rgba(3, 7, 18, 0.06),
-        0px 32px 24px rgba(3, 7, 18, 0.08);
-    }
-
-    transform: perspective(250px) rotateY(10deg) translateX(20px);
-    transform-origin: 50% 50%;
-
-    transition: all 250ms ease-in-out;
-  }
-
-  .carousel_element:hover {
-    z-index: 2;
-    transform: perspective(250px) rotateY(0deg) translateX(0px) scaleX(1.2)
-      scaleY(1.2);
-  }
-
-  .carousel_element:hover ~ .carousel_element {
-    transform: perspective(250px) rotateY(-20deg) translateX(20px) scaleY(0.8)
-      scaleX(0.8);
   }
 }
 
@@ -517,6 +447,82 @@ h3 {
 
   .slider-a input[value="four"]:checked ~ .slider-a-wrapper {
     transform: translateX(calc(-150% / 4));
+  }
+}
+
+.beach-destinations {
+  padding-bottom: 160px; 
+
+  .content {
+    height: clamp(440px, 328.312px + 14.5617vw, 538px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .mobile-carousel input:checked {
+    width: clamp(20px, calc(17.714px + 0.714vw), 28px);
+    background-color: rgba(78, 164, 135, 1);
+  }
+  input {
+    z-index: 2;
+    margin: 0 6px 20px 6px;
+    width: clamp(15px, calc(13.571px + 0.446vw), 20px);
+    height: clamp(15px, calc(13.571px + 0.446vw), 20px);
+    cursor: pointer;
+    transition: all 0.3s;
+    appearance: none;
+    border-radius: 999px;
+    background-color: rgba(78, 164, 135, 0.3);
+  }
+
+  h3 {
+    text-align: center;
+    padding-bottom: 36px;
+  }
+  .carousel {
+    display: flex;
+    align-items: center;
+    left: -54px;
+    width: clamp(660px, calc(100% - 100px), 1100px);
+  }
+  .carousel_element {
+    z-index: 1;
+    width: 300px;
+    border-radius: 16px;
+    img {
+      width: 150%;
+      border-radius: 16px;
+      box-shadow:
+        0px 1px 1px rgba(3, 7, 18, 0.02),
+        0px 5px 4px rgba(3, 7, 18, 0.03),
+        0px 12px 9px rgba(3, 7, 18, 0.05),
+        0px 20px 15px rgba(3, 7, 18, 0.06),
+        0px 32px 24px rgba(3, 7, 18, 0.08);
+    }
+
+    transform: perspective(250px) rotateY(10deg) translateX(20px);
+    transform-origin: 50% 50%;
+
+    transition: all 250ms ease-in-out;
+  }
+
+  .carousel_element:hover {
+    z-index: 2;
+    transform: perspective(250px) rotateY(0deg) translateX(0px) scaleX(1.2)
+      scaleY(1.2);
+  }
+
+  .carousel_element:hover ~ .carousel_element {
+    transform: perspective(250px) rotateY(-20deg) translateX(20px) scaleY(0.8)
+      scaleX(0.8);
+  }
+}
+
+.mobile-carousel {
+  display: none;
+
+  .content {
+    padding: 120px clamp(10px, 8.33%, 120px) 0;
   }
 }
 
@@ -929,7 +935,8 @@ h3 {
         display: block;
         width: 95px;
         height: 98px;
-        background: transparent url("../img/share_arrow.svg") no-repeat 0 0 scroll;
+        background: transparent url("../img/share_arrow.svg") no-repeat 0 0
+          scroll;
         background-size: contain;
       }
     }
@@ -946,9 +953,9 @@ h3 {
         height: 48px;
         border-radius: 40px;
         line-height: 48px;
-        background: #4EA487;
-        color: #F1C953;    
-        cursor: pointer;    
+        background: #4ea487;
+        color: #f1c953;
+        cursor: pointer;
 
         .share-icon-idle {
           position: absolute;
@@ -963,7 +970,19 @@ h3 {
         top: -20px;
         left: calc(50% + 129px);
       }
-    } 
+    }
+  }
+}
+
+.video {
+  .content {
+    padding-top: 25px;
+    padding-bottom: 25px;
+  }
+
+  video {
+    width: 100%;
+    border-radius: 30px;
   }
 }
 

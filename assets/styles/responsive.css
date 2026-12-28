@@ -27,51 +27,6 @@
     }
   }   
   
-    .diagram {
-    .content {
-      flex-direction: column;
-      align-items: space-evenly;
-    }
-
-    figure {
-      header {
-        padding-bottom: 0;
-
-        + .image-wrapper {
-          margin-top: 25px;
-        }
-
-        + figcaption {
-          margin-top: 10px;
-        }
-      }
-  
-      figcaption {
-        flex: unset;
-        padding-bottom: 15px;
-      }
-    }
-
-    &.two-col {
-      .tile {
-        padding-bottom: 30px;
-        flex: unset;
-
-        .image-wrapper {
-          overflow: hidden;
-          flex: unset;
-          max-height: unset;
-
-          img {
-            position: relative;
-            top: unset;
-            left: unset;
-            transform: unset;
-          }
-        }
-      }
-    }
-      
   footer {
         .footer {
             ul {
@@ -88,7 +43,54 @@
             }
         }
     }
+
+  .diagram {
+    .content {
+      flex-direction: column;
+      align-items: space-evenly;
+    }
+  }
+
+  figure {
+    header {
+      padding-bottom: 0;
+
+      + .image-wrapper {
+        margin-top: 25px;
+      }
+
+      + figcaption {
+        margin-top: 10px;
+      }
+    }
+
+    figcaption {
+      flex: unset;
+      padding-bottom: 15px;
+    }
+  }
+
+  &.two-col {
+    .tile {
+      padding-bottom: 30px;
+      flex: unset;
+
+      .image-wrapper {
+        overflow: hidden;
+        flex: unset;
+        max-height: unset;
+
+        img {
+          position: relative;
+          top: unset;
+          left: unset;
+          transform: unset;
+        }
+      }
+    }
+  }
 }
+
 
 @media screen and (max-width: 660px) {
    .mobile-carousel {
@@ -107,7 +109,7 @@
             position: absolute;
             border-radius: 16px;
             transition: all 1s ease-in-out;
-			padding-bottom: 64px;
+			      padding-bottom: 64px;
             justify-content: center;
             .mobile-carousel-img {
                 height: 100%;

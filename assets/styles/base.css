@@ -707,156 +707,166 @@ h3 {
   }
 }
 
-.unordered-list {
+#contact-form {
   .content {
-    color: #3d3d3d;
-    font-family: "Palanquin";
-    font-weight: 400;
-    font-size: clamp(15px, 12px + 0.9375vw, 24px);
-    padding-bottom: clamp(20px, 16px + 1.25vw, 32px);
-    padding-top: clamp(20px, 16px + 1.25vw, 32px);
-
-    p {
-      align-self: flex-start;
-      padding-bottom: 15px;
-    }
-
-    .u-list {
-      padding-left: 24px;
-      list-style: none;
-
-      li {
-        padding-left: 20px;
-        text-indent: -20px;
+    padding-top: clamp(80px, 66.6667px + 4.1667vw, 120px);
+    padding-bottom: clamp(80px, 66.6667px + 4.1667vw, 120px);
+    .contact-info {
+      h2 {
+        font-size: clamp(36px, 30.6667px + 1.6667vw, 52px);
       }
 
-      li::before {
-        content: "";
-        display: inline-block;
-        width: 4px;
-        height: 4px;
-        border-radius: 50%;
-        background-color: #3d3d3d;
-        margin-right: 12px;
-        margin-top: -4px;
-        vertical-align: middle;
+      p {
+        color: #54370d;
+        font-size: 24px;
+        font-family: "Palanquin";
+        font-weight: 500;
+        text-align: center;
+        padding-bottom: 56px;
+        line-height: 1.2;
       }
     }
-  }
-}
 
-.video {
-  .content {
-    padding-top: 25px;
-    padding-bottom: 25px;
-  }
-  
-  video {
-    width: 100%;
-    border-radius: 30px;
-  }
-}
-.diagram {
-  .content {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-evenly;
-  }
-
-  header,
-  .tile-image {
-    text-align: center;
-  }
-
-  figure {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    height: 100%;
-    padding: 0 clamp(10px, calc(5.5dvw/2), 40px);
-
-    header {
-      width: 100%;
-      padding-bottom: 25px;
-      text-align: center;
-      font-family: "Arima";
-      font-weight: 600;
+    form {
       color: #54370d;
-      font-size: clamp(20px, 16.5714px + 1.0714vw, 32px);
-    }
-
-    figcaption {
-      flex: 1 1 0px;
-      padding-bottom: 25px;
+      font-size: 24px;
       font-family: "Palanquin";
-      font-weight: 400;
-      font-size: clamp(15px, 12px + 0.9375vw, 24px);
-    }
+      font-weight: 500;
 
-    .image-wrapper {
-      overflow: hidden;
-      border-radius: clamp(10px, calc(2dvw), 53px);
-      box-shadow: -2px 4px 12px rgba(0, 0, 0, 0.25);
+      .input-fields {
+        display: flex;
+        flex-direction: column;
+        gap: 64px;
+        text-align: left;
+        padding-bottom: 16px;
 
-      img {
-        display: block;
-        width: 100%;
-        max-width: 100%;
+        .first-row {
+          width: 100%;
+          display: flex;
+          gap: 60px;
+        }
+
+        .field {
+          width: 100%;
+          display: flex;
+          flex-direction: column;
+          gap: 20px;
+
+          input {
+            border: none;
+            border-bottom: solid 1px #54370d;
+            color: #4ea487;
+            padding-bottom: 12px;
+            font-size: 24px;
+            font-family: "Palanquin";
+            font-weight: 500;
+            line-height: 1.25;
+          }
+        }
+
+        .field input:focus {
+          outline: none;
+        }
       }
-    }
-  }
 
-  &.two-col {
-    .tile {
-      flex: 1 1 0px;
+      .form-approval {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
 
-      .image-wrapper {
-        overflow: hidden;
-        flex: 0 1 30dvw;
-        max-height: 460px;
-        background-color: #fff;
+        .checkbox {
+          position: relative;
+          z-index: 100;
+          input {
+            width: 20px;
+            height: 20px;
+            display: block;
 
-        img {
-          position: absolute;
-          top: 50%;
-          left: 50%;
-          transform: translate(-50%, -50%);
+            position: absolute;
+            border: 2px solid #54370d;
+            border-radius: 3px;
+            background-color: white;
+            top: 6px;
+            left: 0;
+            appearance: none;
+          }
+
+          input:hover {
+            background-color: #f1c953;
+          }
+          input:checked{ background-color: #4ea487;}
+
+          input:checked::after {
+            position: absolute; 
+            top: -3.5px; 
+            left: 2.5px;
+            content: "\2713";
+           font-weight: bold;
+            color: #f1c953;
+            font-size: 14px;
+           
+          }
+
+          label {
+            color: #54370d;
+            font-size: 15px;
+            font-family: "Palanquin";
+            font-weight: 400;
+            display: block;
+            padding-left: 25px;
+            cursor: pointer;
+
+            a {
+              text-decoration-line: none;
+              color: #4ea487;
+              font-size: 15px;
+              font-family: "Palanquin";
+              font-weight: 400;
+            }
+            a:hover {
+              font-weight: 700;
+              cursor: pointer;
+            }
+          }
+        }
+
+        button {
+          width: 139px;
+          height: 48px;
+          background-color: #4ea487;
+          font-size: 24px;
+          font-family: "Arima";
+          font-weight: 600;
+          color: #f1c953;
+          border-radius: 40px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          margin-top: clamp(40px, 33.3333px + 2.0833vw, 60px);
+          cursor: pointer;
+        }
+
+        button:hover {
+          background-color: #4ea487;
+          text-shadow: -2px 2px 4px rgba(0, 0, 0, 0.25);
+          transition: all 0.3s ease;
+        }
+        button:active {
+          background-color: transparent;
+          color: #737373;
+          border: 1px solid #737373;
         }
       }
     }
-  }
-}
 
-.ordered-list {
-  .content {
-    color: #3D3D3D;
-    font-family: "Palanquin";
-    font-weight: 400;
-    font-size: clamp(16px, 12px + 0.9375vw, 24px);
-    padding-bottom: clamp(32px, 13.3333px + 5.8333vw, 88px);
-    padding-top: clamp(32px, 13.3333px + 5.8333vw, 88px);
-    padding-left: clamp(18px, 6.25vw, 60px);
-    padding-right: clamp(18px, 6.25vw, 60px);
-
-    p {
-      padding-bottom: 15px;
-      line-height:1.1;
-    }
-
-    ol {
-      padding-left:clamp(15px, 10px + 1.5625vw, 30px);
-      li {
-        padding-left: 4px;
+    @keyframes fullRotation {
+      from {
+        transform: rotate(0deg);
+      }
+      to {
+        transform: rotate(359deg);
       }
     }
-  }
-}
-
-@keyframes fullRotation {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(359deg);
   }
 }

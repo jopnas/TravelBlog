@@ -860,52 +860,52 @@ h3 {
         }
       }
     }
+  }
+}
 
-    .ordered-list {
-      .content {
-        color: #3d3d3d;
-        font-family: "Palanquin";
-        font-weight: 400;
-        font-size: clamp(16px, 12px + 0.9375vw, 24px);
-        padding-bottom: clamp(32px, 13.3333px + 5.8333vw, 88px);
-        padding-top: clamp(32px, 13.3333px + 5.8333vw, 88px);
-        padding-left: clamp(18px, 6.25vw, 60px);
-        padding-right: clamp(18px, 6.25vw, 60px);
+.ordered-list {
+  .content {
+    color: #3d3d3d;
+    font-family: "Palanquin";
+    font-weight: 400;
+    font-size: clamp(16px, 12px + 0.9375vw, 24px);
+    padding-bottom: clamp(32px, 13.3333px + 5.8333vw, 88px);
+    padding-top: clamp(32px, 13.3333px + 5.8333vw, 88px);
+    padding-left: clamp(18px, 6.25vw, 60px);
+    padding-right: clamp(18px, 6.25vw, 60px);
 
-        p {
-          padding-bottom: 15px;
-          line-height: 1.1;
-        }
-
-        ol {
-          padding-left: clamp(15px, 10px + 1.5625vw, 30px);
-
-          li {
-            padding-left: 4px;
-          }
-        }
-      }
+    p {
+      padding-bottom: 15px;
+      line-height: 1.1;
     }
 
-    .video {
-      .content {
-        padding-top: 25px;
-        padding-bottom: 25px;
-      }
+    ol {
+      padding-left: clamp(15px, 10px + 1.5625vw, 30px);
 
-      video {
-        width: 100%;
-        border-radius: 30px;
+      li {
+        padding-left: 4px;
       }
     }
+  }
+}
 
-    @keyframes fullRotation {
-      from {
-        transform: rotate(0deg);
-      }
-      to {
-        transform: rotate(359deg);
-      }
-    }
+.video {
+  .content {
+    padding-top: 25px;
+    padding-bottom: 25px;
+  }
+
+  video {
+    width: 100%;
+    border-radius: 30px;
+  }
+}
+
+@keyframes fullRotation {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(359deg);
   }
 }

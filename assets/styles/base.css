@@ -198,6 +198,7 @@ footer {
   right: 0;
   height: 90px;
   background-color: #f1c953;
+  z-index: 3;
 
   nav {
     width: min(100%, 334px);
@@ -1047,6 +1048,7 @@ h3 {
     }
 
     .share-button-wrapper {
+      display: none;
       display: flex;
       flex-direction: column;
       align-items: center;

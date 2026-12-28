@@ -297,9 +297,14 @@
       }
     }
   }
+
+  .share-links {
+      display: none;
+  }  
 }
 
 @media screen and (max-width: 400px) {
+
   footer {
     .footer {
       ul {

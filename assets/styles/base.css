@@ -602,8 +602,8 @@ h3 {
 
           input:checked::after {
             position: absolute; 
-            top: -3px; 
-            left: 2px;
+            top: -3.5px; 
+            left: 2.5px;
             content: "\2713";
            font-weight: bold;
             color: #f1c953;

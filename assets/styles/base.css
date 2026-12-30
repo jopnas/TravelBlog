@@ -347,24 +347,17 @@ h3 {
   .faq-wrapper {
     details {
       background-color: #f1c953;
-      border-radius: 12px;
-      margin-bottom: 32px;
+      border-radius: 12px 12px 0 0;
       color: #54370d;
-      padding: 6px 20px;
-
-      @media (prefers-reduced-motion: no-preference) {
-        interpolate-size: allow-keywords;
-      }
+      padding: 6px 20px 0;
 
       summary {
-        list-style: none;
-        font-size: 24px;
+        display: block;
+        font-size: clamp(18px, 16.2857px + 0.5357vw, 24px);
         font-weight: 700;
         padding-bottom: 0;
         padding-right: 30px;
-
         cursor: pointer;
-        transition: height 0.15s ease-out;
 
         &:after {
           content: "";
@@ -381,35 +374,33 @@ h3 {
         }
       }
 
-      &::details-content {
-        block-size: 0;
-        overflow: hidden;
-        transition:
-          content-visibility 0.2s linear allow-discrete,
-          opacity 0.2s linear,
-          block-size 0.2s linear;
+      &[open] {
+        summary:after {
+          transform: rotate(180deg);
+        }
+        + .summary-content {
+          max-height: 500px;
+        }
       }
+    }
+
+    .summary-content {
+      top: -6px;
+      margin-bottom: 32px;
+      padding: 0 20px 16px;
+      max-height: 0;
+      overflow: hidden;
+      background-color: #f1c953;
+      border-radius: 0 0 12px 12px;
+      transition: max-height .5s linear;
 
       > p {
+        margin-top: 16px;
         padding: 10px;
-        margin: 5px 0 14px;
         background-color: #fff;
         border-radius: 5px;
         font-size: 16px;
         font-weight: 500;
-      }
-
-      &[open] {
-        &::details-content {
-          opacity: 1;
-          block-size: auto;
-        }
-
-        summary {
-          &:after {
-            transform: rotate(180deg);
-          }
-        }
       }
     }
   }
